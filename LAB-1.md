@@ -4,12 +4,12 @@
 Name:Harshil Patel
 class id:8
 ***
-#part 1
-#mapper
+# part 1
+# mapper
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/map1.PNG)
 #reducer
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/reduce1.PNG)
-#input
+# input
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input1.PNG)
 #output
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/output1.PNG)
