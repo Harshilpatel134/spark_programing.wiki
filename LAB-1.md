@@ -10,6 +10,8 @@ class id:8
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/map1.PNG)
 # reducer
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/reduce1.PNG)
+# flow diagram
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/flow.png)
 # input
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input.PNG)
 # output
