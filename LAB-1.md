@@ -14,8 +14,8 @@ we have to write map-reduce program for both the task.
 Finding facebook common friends<br>
 implementing map-reduce for the given task
 # mapper
-key:<friend1,friend2>
-value:<list of friends>
+key:<friend1,friend2> <br>
+value:<list of friends> <br>
 first i will create key-value pair and then sort it. 
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/map1.PNG)
 # reducer
