@@ -24,4 +24,4 @@ class id:8
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input2.PNG)
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input21.PNG)
 # output
-![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/output.PNG)
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/output2.PNG)
