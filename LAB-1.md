@@ -5,6 +5,11 @@
 Name:Harshil Patel<br>
 class id:8
 ***
+# Descrpition
+lab1 is divide in two part 
+1)facebook common friend
+2)avg. reponse time
+we have to write map-reduce program for both the task.
 # part 1
 Finding facebook common friends<br>
 implementing map-reduce for the given task
