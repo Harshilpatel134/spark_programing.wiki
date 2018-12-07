@@ -1,7 +1,7 @@
 [Document](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Document)
 [Scource](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Scource)
 ***
-Name:Harshil Patel
+Name:Harshil Patel<br>
 class id:8
 ***
 # part 1
@@ -10,9 +10,9 @@ class id:8
 # reducer
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/reduce1.PNG)
 # input
-![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input1.PNG)
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/input.PNG)
 # output
-![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/output1.PNG)
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/ouput1.PNG)
 # part 2
 # mapper
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab1/Document/map2.PNG)
