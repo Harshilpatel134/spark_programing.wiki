@@ -1,6 +1,6 @@
-[Document](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Document)
+[Document](https://github.com/Harshilpatel134/spark_programing/tree/master/m2-ice5/Document)
 <br>
-[Scource](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Scource)
+[Scource](https://github.com/Harshilpatel134/spark_programing/tree/master/m2-ice5/Scource)
 <br>
 [video](https://youtu.be/9gd9uLCg-KE)
 ***
