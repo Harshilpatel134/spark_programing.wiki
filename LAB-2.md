@@ -34,4 +34,29 @@ use hive to create table and run 10 query.
 ***
 
 # task2
+create a collection solr update schema to fit dataset and run 10 query.
+# schema
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2datatype.PNG)
+# loading dataset
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2upload.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q1.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q2.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q3.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q4.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q5.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q6.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q7.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q8.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q9.PNG)
+***
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/2q10.PNG)
 # task 3
