@@ -20,6 +20,7 @@ using this code to create graph
 i am using this dame code for all the there dt,nb,rf with just changing the model and few paramenter.
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab4/Document/2code.PNG)
 ## output
+output shows Confusion matrix, Accuracy based on FMeasure, Precision & Recall for all the algorithms.
 ## Decision Tree 
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab4/Document/dt.PNG)
 ## Naïve Bayes,
