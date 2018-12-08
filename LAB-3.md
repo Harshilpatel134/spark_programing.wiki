@@ -40,11 +40,11 @@ loading data and creating temp views.
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q6.PNG)
 ## query7 finding the average goals scored by grouping home_team_name
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q7.PNG)
-## query8
+## query8 showing data like Stage, Stadium, City,home_team_name(20 rows)
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q8.PNG)
-## query9
+## query9 showing name of stadium
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q9.PNG)
-## query10
+## query10 match count played by country
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q10.PNG)
 # Rdd
 convert the data frame to rdd and running few query on it.
