@@ -32,8 +32,10 @@ for this part i have writen two program
 1) stream data from twitter
 2)word count the data
 # stream code
+this will stream data from twitter to the word count program
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab4/Document/3codefinal.PNG)
 # word count
+map reduce for word count of live twitter data.
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab4/Document/3code.PNG)
 # output
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab4/Document/3output.PNG)
