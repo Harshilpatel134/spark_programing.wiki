@@ -89,10 +89,10 @@ i have installed cassandra on windows and created a table and insert 4 records i
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3data.PNG)
 # query1 
 ### Find user that took course ID 100
-https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG)
 # query2
 ### Find user that completed the course (have completion_status = 0)
-https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG)
 # query3
 ### Find user that took course before '2000-01-01'
-https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab2/Document/3q1.PNG)
