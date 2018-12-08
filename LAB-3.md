@@ -1,6 +1,6 @@
-[Document](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Document)
+[Document](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab3/Document)
 <br>
-[Scource](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab1/Scource)
+[Scource](https://github.com/Harshilpatel134/spark_programing/tree/master/Lab3/Scource)
 ***
 Name:Harshil Patel<br>
 class id:8
