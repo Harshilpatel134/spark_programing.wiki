@@ -48,4 +48,4 @@ loading data and creating temp views.
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q10.PNG)
 # Rdd
 convert the data frame to rdd and running few query on it.
-![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2code2.PNG)
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/Lab3/Document/2q2code.PNG)
