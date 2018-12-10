@@ -11,7 +11,7 @@ class id:8
 matrix multiplication using map-reduce
 # code
 ## mapper
-https://github.com/Harshilpatel134/spark_programing/blob/master/m1-ice3/Document/mapper.PNG
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/m1-ice3/Document/mapper.PNG)
 ## reducer
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/m1-ice3/Document/reducer.PNG)
 # input
