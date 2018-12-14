@@ -32,3 +32,11 @@ i was not having access to geni so i created the same network using virtual box 
 ## server output
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/1/clientout.PNG)
 # part 2 (b)()
+## client code
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/clientcode.PNG)
+## serve code
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/servercode.PNG)
+## client output
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/clientout.PNG)
+## server output
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/clientout.PNG)
