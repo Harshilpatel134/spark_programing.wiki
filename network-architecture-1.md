@@ -40,3 +40,13 @@ i was not having access to geni so i created the same network using virtual box 
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/clientout.PNG)
 ## server output
 ![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/2/clientout.PNG)
+# part 3 (c)
+## client code
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/3/clientcode.PNG)
+## serve code
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/3/servercode.PNG)
+## client output
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/3/clientout2.PNG)
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/3/clientout2.PNG)
+## server output
+![](https://github.com/Harshilpatel134/spark_programing/blob/master/project/Document/part2/3/clientout.PNG)
